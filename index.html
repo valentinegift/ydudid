@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>G</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(135deg, #F7D1D8, #F4BBC9);
+            text-align: center;
+            padding: 20px;
+            color: white;
+            min-height: 100vh;
+            margin: 0;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 30px;
+            background: rgba(0,0,0,0.2);
+            border-radius: 20px;
+            backdrop-filter: blur(10px);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+        }
+        h1 {
+            font-size: 2.8em;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+        .letter {
+            text-align: left;
+            background: rgba(255,255,255,0.95);
+            padding: 25px;
+            border-radius: 15px;
+            margin: 25px 0;
+            color: #333;
+            line-height: 1.8;
+            font-size: 1.1em;
+        }
+        .footer {
+            margin-top: 40px;
+            font-size: 0.9em;
+            opacity: 0.8;
+        }
+        img {
+            transition: transform 0.3s ease;
+            border: 3px solid white;
+        }
+        img:hover {
+            transform: scale(1.05);
+        }
+        iframe {
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>💖 G 💖</h1>
+        <p style="font-size: 1.4em; margin-bottom: 30px;">For: Y</p>
+        
+        <div class="letter">
+            Hdheuxud
+        </div>
+        
+        <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 15px; margin: 30px 0;"><img src="images/photo_8513979925_1770398249.jpg" style="width: 100%; height: 200px; object-fit: cover; border-radius: 10px; box-shadow: 0 5px 15px rgba(0,0,0,0.2);"></div>
+        
+        
+        
+        <div class="footer">
+            💝 Made with love using Valentine Website Maker 💝
+        </div>
+    </div>
+    
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const correctPasscode = "2627";
+            let attempts = 0;
+            
+            function checkPasscode() {
+                const entered = prompt("🔐 Enter passcode to view this website:");
+                if (entered === correctPasscode) {
+                    document.body.style.display = 'block';
+                } else {
+                    attempts++;
+                    if (attempts >= 3) {
+                        document.body.innerHTML = '<div style="text-align: center; padding: 50px; color: white;"><h1>🔒 Access Denied</h1><p>Too many failed attempts!</p></div>';
+                    } else {
+                        alert("Wrong passcode! Try again.");
+                        checkPasscode();
+                    }
+                }
+            }
+            
+            checkPasscode();
+        });
+    </script>
+    
+</body>
+</html>
